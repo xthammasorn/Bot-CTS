@@ -1,0 +1,19 @@
+# Download files
+downloads/*
+processed/*
+reports/*
+logs/*
+
+# Excel
+*.xlsx
+*.xls
+~$*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+venv/
+.venv/
